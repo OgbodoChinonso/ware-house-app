@@ -1,5 +1,5 @@
 // import { useState } from 'react'
-import HomePage from './Components/Products-entry'
+import HomePage from './Components/HomePage'
 import './App.css'
 
 function App() {
@@ -7,8 +7,7 @@ function App() {
 
   return (
     <>
-    {/* <h2>house</h2> */}
-  <HomePage />
+    <HomePage />
     </>
   )
 }
